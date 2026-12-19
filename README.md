@@ -2,6 +2,10 @@
 
 This is Norulab's contribution fork of [Watchy Faces](https://github.com/fbiego/watchy_faces). Our [Papier face for Watchy v2.0 running Chronos is proposed upstream](https://github.com/fbiego/watchy_faces/pull/2). The [Norulab installation guide](https://norulab.com/en/watch-faces/#papier-chronos-watchy) links the preview package and explains the required firmware. The contribution remains under review; Bluetooth transfer and physical watch testing are pending.
 
+This package needs Chronos on a Watchy v2.0. If you have an ESP32-S3 Watchy V3, use the [separate offline firmware guide](https://norulab.com/en/watch-faces/#papier-watchy-v3).
+
+On a round Wear OS watch, [preview the four palettes of the paid Papier edition](https://norulab.com/en/watch-faces/papier-wear-os/).
+
 [Explore Norulab's Garmin watch faces](https://norulab.com/garmin-watch-faces/).
 
 ---
