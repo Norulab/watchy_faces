@@ -1,6 +1,6 @@
 <a href="https://norulab.com/en/watch-faces/"><img src="https://norulab.com/assets/portfolio/norulab-studio.png" width="160" alt="Norulab" /></a>
 
-This is Norulab's contribution fork of [Watchy Faces](https://github.com/fbiego/watchy_faces). Our [Papier face for Watchy v2.0 running Chronos is proposed upstream](https://github.com/fbiego/watchy_faces/pull/2). The [Norulab installation guide](https://norulab.com/en/watch-faces/#papier-chronos-watchy) links the preview package and explains the required firmware. The contribution remains under review; Bluetooth transfer and physical watch testing are pending.
+This is Norulab's contribution fork of [Watchy Faces](https://github.com/fbiego/watchy_faces). Our [Papier face for Watchy v2.0 running Chronos was merged upstream](https://github.com/fbiego/watchy_faces/pull/2). The [Norulab installation guide](https://norulab.com/en/watch-faces/#papier-chronos-watchy) links the preview package and explains the required firmware. Choose [Papier in the official watch face list](https://github.com/fbiego/watchy_faces/blob/master/screens/README.md) and keep the filename `papier.zip` when transferring the file.
 
 [One physical Watchy v2.0 test](https://github.com/fbiego/dt78-esp32-firmware/issues/3#issuecomment-8196850427) by fbiego confirms transfer with Chronos Manager and a visible time and date. Restart behaviour still needs checking.
 
